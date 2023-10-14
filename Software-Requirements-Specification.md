@@ -34,9 +34,9 @@ The webapp shall have the following core functionalities.
 
 ## Definitions, Acronyms, and Abbreviations
 
-# Overall Description
-
 Application - The Used Books Digital Exchange System
+
+# Overall Description
 
 ## Product Perspective
 
