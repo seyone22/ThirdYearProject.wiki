@@ -94,4 +94,6 @@ None so far.
 
 ### 6. Error handling and recovery
 
+### 7. Localization
+
 # Appendices
