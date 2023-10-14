@@ -71,27 +71,27 @@ Individuals
 
 ## Functional Requirements
 
+### 1. System Features
+
+### 2. External Interface Requirements
+
+### 3. User Interface Requirements
+
+### 4. Database Requirements
+
 ## Non Functional Requirements
 
-### External Interface Requirements
-
-### System Features
-
-### User Interface Requirements
-
-### Database Requirements
-
-### Legal and Compliance Requirements
+### 1. Legal and Compliance Requirements
 None so far.
 
-### Security Requirements
+### 2. Security Requirements
 
-### Performance Requirements
+### 3. Performance Requirements
 
-### Quality Attributes
+### 4. Quality Attributes
 
-### Constraints
+### 5. Constraints
 
-### Error handling and recovery
+### 6. Error handling and recovery
 
 # Appendices
