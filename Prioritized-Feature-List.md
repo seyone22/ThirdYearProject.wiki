@@ -4,6 +4,7 @@
 3. Search, tags
 
 ### High Priority
+1.location based service
 
 ### Normal Priority
 1. Seller ratings and reviews
