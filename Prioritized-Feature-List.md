@@ -13,3 +13,4 @@
 1. Admin functionality
 
 ### Lowest Priority
+1. In App chat
